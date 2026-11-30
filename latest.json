@@ -1,0 +1,16 @@
+{
+  "version": "0.1.1",
+  "buildNumber": 2,
+  "releaseDate": "2026-11-30",
+  "mandatory": false,
+  "changelog": [
+    "新增 Windows 安装包与软件内自动更新（阿里云主源 + GitHub 备用源）",
+    "安装向导内置简体中文，支持选择安装目录",
+    "新增顶栏 PiliPala 单线流体字标，跟随主题色",
+    "修复视频加载动画循环接缝与缓冲门闪烁"
+  ],
+  "downloadUrl": "https://otakusdremingworld.xyz/pilipala/releases/PiliPala-Setup-0.1.1-x64.exe",
+  "fallbackUrl": "https://github.com/notrespond/pilipala-releases/releases/download/v0.1.1/PiliPala-Setup-0.1.1-x64.exe",
+  "sha256": "4eea69127beb6d7ae8228921e1c7c3fe8ffa7167b32eeca128ea89dcf3ddbd35",
+  "fileSize": 174473061
+}
