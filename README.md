@@ -1,8 +1,9 @@
-# PiliPala Releases
+# Kirami Releases
 
-PiliPala Windows 安装包与自动更新清单。
+Kirami Windows 安装包与自动更新备用清单。
 
-- 最新安装包：见 Releases
-- 更新清单：releases/latest/download/latest.json
+- 主仓库与源码：[notrespond/Kirami](https://github.com/notrespond/Kirami)
+- 发布版本：见 [Releases](https://github.com/notrespond/kirami-releases/releases)
+- 备用更新清单：`latest.json`
 
-应用内更新优先使用阿里云主源，不可达时回退到本仓库的 latest.json。
+应用内更新优先使用主更新源，不可达时回退至本仓库的更新清单与发布文件。
