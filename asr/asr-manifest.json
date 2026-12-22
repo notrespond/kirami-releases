@@ -1,0 +1,189 @@
+{
+    "schema":  1,
+    "plugin":  "asr",
+    "protocol":  1,
+    "runtime":  {
+                    "id":  "sherpa-onnx-v2.0.4-win-x64-mt-cpu",
+                    "version":  "2.0.4-1",
+                    "platform":  "windows-x64",
+                    "entry":  "kirami-asr.exe",
+                    "files":  [
+                                  "kirami-asr.exe",
+                                  "sherpa-onnx-c-api.dll",
+                                  "onnxruntime.dll",
+                                  "onnxruntime_providers_shared.dll"
+                              ],
+                    "archive":  {
+                                    "urls":  [
+                                                 "http://101.200.208.212/kirami/asr/runtime/kirami-asr-runtime-2.0.4-1-win-x64.zip",
+                                                 "https://kirami.otakusdremingworld.xyz/asr/runtime/kirami-asr-runtime-2.0.4-1-win-x64.zip",
+                                                 "https://github.com/notrespond/pilipala-releases/releases/download/asr-2026-06-05/kirami-asr-runtime-2.0.4-1-win-x64.zip"
+                                             ],
+                                    "size":  8631759,
+                                    "sha256":  "8a430b7c9f8e6845e41fb2c24df53c87168cb95ad25b4d26f6d510345e309dd4"
+                                }
+                },
+    "models":  {
+                   "zh_en":  {
+                                 "id":  "x-asr-480ms-zh-en-int8-2026-06-05",
+                                 "version":  "2026-06-05",
+                                 "languages":  [
+                                                   "zh",
+                                                   "en"
+                                               ],
+                                 "chunkMs":  480,
+                                 "punct":  false,
+                                 "files":  {
+                                               "encoder":  "encoder.int8.onnx",
+                                               "decoder":  "decoder.onnx",
+                                               "joiner":  "joiner.int8.onnx",
+                                               "tokens":  "tokens.txt"
+                                           },
+                                 "license":  {
+                                                 "spdx":  "Apache-2.0",
+                                                 "notice":  "X-ASR / sherpa-onnx NOTICE"
+                                             },
+                                 "archive":  {
+                                                 "urls":  [
+                                                              "http://101.200.208.212/kirami/asr/models/zh_en/kirami-asr-zh-en-2026-06-05.zip",
+                                                              "https://kirami.otakusdremingworld.xyz/asr/models/zh_en/kirami-asr-zh-en-2026-06-05.zip",
+                                                              "https://github.com/notrespond/pilipala-releases/releases/download/asr-2026-06-05/kirami-asr-zh-en-2026-06-05.zip"
+                                                          ],
+                                                 "size":  129667515,
+                                                 "sha256":  "12579f4229ee798cfe8fcba1372d97eb5eb0e6382d523f1a9d224be11791cb7e"
+                                             }
+                             }
+               },
+    "profiles":  {
+                     "zipformer_zh_en_cpu":  {
+                                                 "backend":  "cpu",
+                                                 "markerFile":  "installed.json",
+                                                 "installedBytes":  192900000,
+                                                 "runtime":  {
+                                                                 "id":  "sherpa-onnx-v2.0.4-win-x64-mt-cpu",
+                                                                 "version":  "2.0.4-1",
+                                                                 "platform":  "windows-x64",
+                                                                 "entry":  "kirami-asr.exe",
+                                                                 "files":  [
+                                                                               "kirami-asr.exe",
+                                                                               "sherpa-onnx-c-api.dll",
+                                                                               "onnxruntime.dll",
+                                                                               "onnxruntime_providers_shared.dll"
+                                                                           ],
+                                                                 "archive":  {
+                                                                                 "urls":  [
+                                                                                              "http://101.200.208.212/kirami/asr/runtime/kirami-asr-runtime-2.0.4-1-win-x64.zip",
+                                                                                              "https://kirami.otakusdremingworld.xyz/asr/runtime/kirami-asr-runtime-2.0.4-1-win-x64.zip",
+                                                                                              "https://github.com/notrespond/pilipala-releases/releases/download/asr-2026-06-05/kirami-asr-runtime-2.0.4-1-win-x64.zip"
+                                                                                          ],
+                                                                                 "size":  8631759,
+                                                                                 "sha256":  "8a430b7c9f8e6845e41fb2c24df53c87168cb95ad25b4d26f6d510345e309dd4"
+                                                                             }
+                                                             },
+                                                 "model":  {
+                                                               "pack":  "zh_en",
+                                                               "id":  "x-asr-480ms-zh-en-int8-2026-06-05",
+                                                               "version":  "2026-06-05",
+                                                               "languages":  [
+                                                                                 "zh",
+                                                                                 "en"
+                                                                             ],
+                                                               "chunkMs":  480,
+                                                               "punct":  false,
+                                                               "files":  [
+                                                                             "encoder.int8.onnx",
+                                                                             "decoder.onnx",
+                                                                             "joiner.int8.onnx",
+                                                                             "tokens.txt"
+                                                                         ],
+                                                               "license":  {
+                                                                               "spdx":  "Apache-2.0",
+                                                                               "notice":  "X-ASR / sherpa-onnx NOTICE"
+                                                                           },
+                                                               "archive":  {
+                                                                               "urls":  [
+                                                                                            "http://101.200.208.212/kirami/asr/models/zh_en/kirami-asr-zh-en-2026-06-05.zip",
+                                                                                            "https://kirami.otakusdremingworld.xyz/asr/models/zh_en/kirami-asr-zh-en-2026-06-05.zip",
+                                                                                            "https://github.com/notrespond/pilipala-releases/releases/download/asr-2026-06-05/kirami-asr-zh-en-2026-06-05.zip"
+                                                                                        ],
+                                                                               "size":  129667515,
+                                                                               "sha256":  "12579f4229ee798cfe8fcba1372d97eb5eb0e6382d523f1a9d224be11791cb7e"
+                                                                           }
+                                                           },
+                                                 "requiredRuntimeFiles":  [
+                                                                              "kirami-asr.exe",
+                                                                              "sherpa-onnx-c-api.dll",
+                                                                              "onnxruntime.dll",
+                                                                              "onnxruntime_providers_shared.dll"
+                                                                          ],
+                                                 "requiredModelFiles":  [
+                                                                            "encoder.int8.onnx",
+                                                                            "decoder.onnx",
+                                                                            "joiner.int8.onnx",
+                                                                            "tokens.txt"
+                                                                        ]
+                                             },
+                     "sensevoice_multi_vulkan":  {
+                                                     "backend":  "vulkan",
+                                                     "markerFile":  "installed_sensevoice.json",
+                                                     "installedBytes":  309906218,
+                                                     "runtime":  {
+                                                                     "id":  "sensevoice-ggml-vulkan-win-x64",
+                                                                     "version":  "0.1.0-1",
+                                                                     "platform":  "windows-x64",
+                                                                     "entry":  "kirami-asr-sensevoice.exe",
+                                                                     "files":  [
+                                                                                   "kirami-asr-sensevoice.exe"
+                                                                               ],
+                                                                     "archive":  {
+                                                                                     "urls":  [
+                                                                                                  "http://101.200.208.212/kirami/asr/runtime/kirami-asr-sensevoice-runtime-0.1.0-1-win-x64.zip",
+                                                                                                  "https://kirami.otakusdremingworld.xyz/asr/runtime/kirami-asr-sensevoice-runtime-0.1.0-1-win-x64.zip",
+                                                                                                  "https://github.com/notrespond/pilipala-releases/releases/download/asr-sensevoice-2026-12-21/kirami-asr-sensevoice-runtime-0.1.0-1-win-x64.zip"
+                                                                                              ],
+                                                                                     "size":  16856739,
+                                                                                     "sha256":  "14259da5f73087e76d2f4d4f78eae44008d3db6c8d135eb46b3f34ef0e2e46e8"
+                                                                                 }
+                                                                 },
+                                                     "model":  {
+                                                                   "pack":  "multi",
+                                                                   "id":  "sensevoice-small-q8-2026-12-21",
+                                                                   "version":  "2026-12-21",
+                                                                   "languages":  [
+                                                                                     "auto",
+                                                                                     "zh",
+                                                                                     "en",
+                                                                                     "ja",
+                                                                                     "ko",
+                                                                                     "yue"
+                                                                                 ],
+                                                                   "chunkMs":  500,
+                                                                   "punct":  true,
+                                                                   "files":  [
+                                                                                 "sensevoice-small-q8.gguf",
+                                                                                 "fsmn-vad.gguf"
+                                                                             ],
+                                                                   "license":  {
+                                                                                   "spdx":  "Apache-2.0",
+                                                                                   "notice":  "SenseVoiceSmall-GGUF / fsmn-vad-GGUF / llama.cpp / FunASR NOTICE"
+                                                                               },
+                                                                   "archive":  {
+                                                                                   "urls":  [
+                                                                                                "http://101.200.208.212/kirami/asr/models/multi/kirami-asr-sensevoice-small-q8-2026-12-21.zip",
+                                                                                                "https://kirami.otakusdremingworld.xyz/asr/models/multi/kirami-asr-sensevoice-small-q8-2026-12-21.zip",
+                                                                                                "https://github.com/notrespond/pilipala-releases/releases/download/asr-sensevoice-2026-12-21/kirami-asr-sensevoice-small-q8-2026-12-21.zip"
+                                                                                            ],
+                                                                                   "size":  244891671,
+                                                                                   "sha256":  "a003ec3469d937c1838fc9f74680ce3577b7666a73c4335034201c32c3202268"
+                                                                               }
+                                                               },
+                                                     "requiredRuntimeFiles":  [
+                                                                                  "kirami-asr-sensevoice.exe"
+                                                                              ],
+                                                     "requiredModelFiles":  [
+                                                                                "sensevoice-small-q8.gguf",
+                                                                                "fsmn-vad.gguf"
+                                                                            ]
+                                                 }
+                 }
+}
