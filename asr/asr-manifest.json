@@ -19,8 +19,8 @@
                                                  "https://kirami.otakusdremingworld.xyz/asr/runtime/kirami-asr-runtime-2.0.4-1-win-x64.zip",
                                                  "https://github.com/notrespond/pilipala-releases/releases/download/asr-2026-06-05/kirami-asr-runtime-2.0.4-1-win-x64.zip"
                                              ],
-                                    "size":  8631759,
-                                    "sha256":  "8a430b7c9f8e6845e41fb2c24df53c87168cb95ad25b4d26f6d510345e309dd4"
+                                    "size":  8654611,
+                                    "sha256":  "6650498d096cdb768bf7d40347faa1700285b5f18bea75dbab9190e98833a8ed"
                                 }
                 },
     "models":  {
@@ -76,8 +76,8 @@
                                                                                               "https://kirami.otakusdremingworld.xyz/asr/runtime/kirami-asr-runtime-2.0.4-1-win-x64.zip",
                                                                                               "https://github.com/notrespond/pilipala-releases/releases/download/asr-2026-06-05/kirami-asr-runtime-2.0.4-1-win-x64.zip"
                                                                                           ],
-                                                                                 "size":  8631759,
-                                                                                 "sha256":  "8a430b7c9f8e6845e41fb2c24df53c87168cb95ad25b4d26f6d510345e309dd4"
+                                                                                 "size":  8654611,
+                                                                                 "sha256":  "6650498d096cdb768bf7d40347faa1700285b5f18bea75dbab9190e98833a8ed"
                                                                              }
                                                              },
                                                  "model":  {
@@ -126,7 +126,7 @@
                      "sensevoice_multi_vulkan":  {
                                                      "backend":  "vulkan",
                                                      "markerFile":  "installed_sensevoice.json",
-                                                     "installedBytes":  309906218,
+                                                     "installedBytes":  309944106,
                                                      "runtime":  {
                                                                      "id":  "sensevoice-ggml-vulkan-win-x64",
                                                                      "version":  "0.1.0-1",
@@ -141,8 +141,8 @@
                                                                                                   "https://kirami.otakusdremingworld.xyz/asr/runtime/kirami-asr-sensevoice-runtime-0.1.0-1-win-x64.zip",
                                                                                                   "https://github.com/notrespond/pilipala-releases/releases/download/asr-sensevoice-2026-12-21/kirami-asr-sensevoice-runtime-0.1.0-1-win-x64.zip"
                                                                                               ],
-                                                                                     "size":  16856739,
-                                                                                     "sha256":  "14259da5f73087e76d2f4d4f78eae44008d3db6c8d135eb46b3f34ef0e2e46e8"
+                                                                                     "size":  16869816,
+                                                                                     "sha256":  "3f69085a215f9ccf1c741264a17600513cab3e4728587121360ce75b3296ef7d"
                                                                                  }
                                                                  },
                                                      "model":  {
